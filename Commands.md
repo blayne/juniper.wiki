@@ -1,1 +1,1 @@
-'''show route terse'''
+```show route terse```
